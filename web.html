@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(to right, #9e0c81, #311cd0);
+      font-family: Arial, sans-serif;
+    }
+    .welcome {
+      font-size: 40px;
+      color: white;
+      cursor: pointer;
+      padding: 20px 40px;
+      border: 2px solid white;
+      border-radius: 12px;
+      transition: 0.3s;
+      text-align: center;
+    }
+    .welcome:hover {
+      background-color: white;
+      color: #9e0c81;
+    }
+  </style>
+</head>
+<body>
+  <div class="welcome" onclick="enterSite()">Welcome to My Website</div>
+
+  <script>
+    function enterSite() {
+      // جب user click کرے گا تو یہ اصل ویب سائٹ پر بھیج دے گا
+      window.location.href = "index-20250818-.html";
+    }
+  </script>
+</body>
+</html>
